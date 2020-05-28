@@ -13,9 +13,10 @@ All shaders fall in one or many of these specific categories:
   - The original Anime4K algorithm repurposed as a deblur shader. We assume that a gaussian kernel degradation is similar to the blur produced by bilinear upscaling.
   - CNN upscalers repurposed as a deblur shader (M/L variants). Similar to DoG but the residual is obtained using the CNNs.
   - DTD shader (See mixed shaders section.)
+  - Mixed Upscale + Deblur CNN shaders (See mixed shaders section.)
 - **Denoise shaders** (Performs denoising. Decrease the noise level in an image. Different shaders have different expectation of the noise distribution.)
   - Bilateral filters (Mean/Median/Mode variants) (Each is better at reducing a specific type of noise distribution and have different perceptual qualities.)
-  - Mixed Upscale+Denoise CNN shaders (See mixed shaders section.)
+  - Mixed Upscale + Denoise CNN shaders (See mixed shaders section.)
 
 - **Resampling artifact removal shaders** (Tries to reduce the magnitude of resampling artifacts caused by non-linear resampling. E.g. ringing, aliasing.)
   - High quality CNN shaders (M/L/UL variants)
