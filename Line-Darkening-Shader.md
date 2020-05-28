@@ -20,7 +20,7 @@ The recommended version to use is `Anime4K_DarkLines_HQ.glsl`.
 
 ## Settings
 ```
-#define STRENGTH 1.5 //Line darken proportional strength, higher is darker.improves quality at the cost of speed.
+#define STRENGTH 1.5 //Line darken proportional strength, higher is darker.
 ```
 
 ## Special considerations
