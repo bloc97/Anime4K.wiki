@@ -19,7 +19,7 @@ All shaders fall in one or many of these specific categories:
   - Bilateral filters (Mean/Median/Mode variants) (Each is better at reducing a specific type of noise distribution and have different perceptual qualities.)
   - Mixed Upscale + Denoise CNN shaders (See mixed shaders section.)
 
-- **Resampling artifact removal shaders** (Tries to reduce the magnitude of resampling artifacts caused by non-linear resampling. E.g. ringing, aliasing.)
+- **[Resampling artifact removal shaders](RA-Shaders)** (Tries to reduce the magnitude of resampling artifacts caused by non-linear resampling. E.g. ringing, aliasing.)
   - High quality CNN shaders (M/L/UL variants)
   - Fast DoG variant (Might blur edges in lower resolution images.)
 
