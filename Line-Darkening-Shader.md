@@ -12,6 +12,8 @@ Anime4K_DarkLines_VeryFast.glsl
 ## Description
 Makes lines darker, increasing perceived contrast. Good for anime with very light lines and/or alongside line thinning, as thinner lines might become even lighter. Use according to personal taste and type of anime.
 
+The recommended version to use is `Anime4K_DarkLines_HQ.glsl`.
+
 ## Related shaders
 [Line Thinning Shader](Line-Thinning-Shader)  
 [DTD Shader](DTD-Shader)
