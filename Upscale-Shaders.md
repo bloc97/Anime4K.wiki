@@ -1,0 +1,9 @@
+## Example (Original / Upscaled)
+<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/LR.png" width="487" />
+<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/SR.png" width="487" />
+
+Performs super-resolution. Increases (usually double) image size with the expectation that the low resolution image is artifact-free. I.e. No noise, blur or any other degradation.
+
+Any degradation remaining on the image will be amplified. It is better to use other shaders first to reduce noise or blur.
+
+CNN_M and CNN_L variants also introduces small amounts of checkerboard artifacts due to the pixelshuffle layer and the low parameter count.
