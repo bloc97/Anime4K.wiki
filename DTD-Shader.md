@@ -14,7 +14,6 @@ For blurry images, this shader restores perceptual quality better than deblur al
 
 ## Related shaders
 See related shaders for settings and special considerations.
-
 [Line Thinning Shader](Line-Thinning-Shader)  
 [Line Darkening Shader](Line-Darkening-Shader)  
 [DTD Shader](DTD-Shader)
