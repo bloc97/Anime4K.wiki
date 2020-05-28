@@ -1,0 +1,18 @@
+## Example (Degraded / Processed)
+<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/Blur.png" width="350" />
+<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/DTD.png" width="350" />
+
+## Files
+```
+Anime4K_ThinLines + Anime4K_DarkLines + (Anime4K_Deblur or Anime4K_Upscale_Deblur)
+```
+
+## Description
+Not a shader per-se, but a combination of three shaders. DTD is short for Darken-Thin-Deblur. It tries to restore perceptual quality of lines in blurry images by darkening lines, thinning them and then applying a deblur shader. This undoes what blur does to lines, since blur spreads lines out, thickens them and makes them lighter.
+
+## Related shaders
+See related shaders for settings and special considerations.
+
+[Line Thinning Shader](Line-Thinning-Shader)  
+[Line Darkening Shader](Line-Darkening-Shader)  
+[DTD Shader](DTD-Shader)
