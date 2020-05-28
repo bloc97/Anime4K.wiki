@@ -14,6 +14,8 @@ Anime4K_Upscale_Original_x2.glsl
 ## Description
 Performs super-resolution. Doubles image size with the expectation that the low resolution image is artifact-free. (I.e. No noise, blur or any other degradation.) Different variants of upscaling shaders can be stacked for x4 or even x8 upscaling.
 
+The recommended version to use is `Anime4K_Upscale_CNN_L_x2.glsl` for mid/high end GPUs and `Anime4K_Upscale_CNN_M_x2.glsl` for less powerful GPUs. Only use `Anime4K_Upscale_CNN_UL_x2.glsl` if you have a very high end GPU like Vega 64 or RTX 2080.
+
 ## Related shaders
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)  
 [Upscale+Denoise Shaders](Upscale-Denoise-Shaders)
