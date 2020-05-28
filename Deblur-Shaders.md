@@ -1,8 +1,4 @@
-## Example (Original / Degraded / Processed)
-<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/HR.png" width="350" />
-
-_
-
+## Example (Degraded / Processed)
 <img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/Blur.png" width="350" />
 <img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/Deblur.png" width="350" />
 
