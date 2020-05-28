@@ -1,6 +1,6 @@
 ## Example (Original / Upscaled)
-<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/LR.png" width="380" />
-<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/SR.png" width="380" />
+<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/LR.png" width="350" />
+<img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/SR.png" width="350" />
 
 Performs super-resolution. Increases (usually double) image size with the expectation that the low resolution image is artifact-free. I.e. No noise, blur or any other degradation.
 
