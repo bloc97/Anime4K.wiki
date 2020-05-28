@@ -15,7 +15,7 @@ All shaders fall in one or many of these specific categories:
   - CNN upscalers repurposed as a deblur shader (M/L variants). Similar to DoG but the residual is obtained using the CNNs.
   - DTD shader (See mixed shaders section.)
   - Mixed Upscale + Deblur CNN shaders (See mixed shaders section.)
-- **Denoise shaders** (Performs denoising. Decrease the noise level in an image. Different shaders have different expectation of the noise distribution.)
+- **[Denoise shaders](Denoise-Shaders)** (Performs denoising. Decrease the noise level in an image. Different shaders have different expectation of the noise distribution.)
   - Bilateral filters (Mean/Median/Mode variants) (Each is better at reducing a specific type of noise distribution and have different perceptual qualities.)
   - Mixed Upscale + Denoise CNN shaders (See mixed shaders section.)
 
