@@ -19,6 +19,14 @@ The recommended version to use is `Anime4K_Deblur_DoG.glsl`.
 [DTD Shader](DTD-Shaders)  
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)
 
+## Settings
+```
+#define STRENGTH 0.6 //De-blur proportional strength, higher is sharper. However, it is better to tweak BLUR_CURVE instead to avoid ringing.
+#define BLUR_CURVE 0.6 //De-blur power curve, lower is sharper. Good values are between 0.3 - 1. Values greater than 1 softens the image;
+#define BLUR_THRESHOLD 0.1 //Value where curve kicks in, used to not de-blur already sharp edges. Only de-blur values that fall below this threshold.
+#define NOISE_THRESHOLD 0.001 //Value where curve stops, used to not sharpen noise. Only de-blur values that fall above this threshold.
+```
+
 ## Special considerations
 Any non-Gaussian degradation remaining on the image will be amplified. It is better to use other shaders first to reduce noise or other artifacts.
 
