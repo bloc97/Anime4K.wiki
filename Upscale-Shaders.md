@@ -30,3 +30,5 @@ As this shader doubles the image size and quadruples the number of pixels, other
 `Anime4K_Auto_Downscale_Pre_x4.glsl` can be used between the first pass and the second pass of upscaling for 1440p/4K monitors. This shader downscales the intermediate image so that the second upscaling pass does not upscale beyond your screen size, wasting processing power.
 
 `mpv` does not support activating the same shader twice. It is recommended to use different variants for larger upscales, with the slowest/highest quality variant running first. Copying and renaming the shader works, but due to an unknown cause, the shaders will run significantly slower. Thus it highly recommended to use different variants.
+
+As higher resolution anime (E.g. 1080p) have less sub-pixel detail, it is possible to use low quality variants such as `Anime4K_Upscale_DoG_x2.glsl` and `Anime4K_Upscale_Original_x2.glsl` for better speed without compromising much quality. The CNN upscalers are best at upscaling sub-pixel detail, and they are usually overkill for 1080p->4K upscaling, especially if a previous upscaling pass was used. (eg. 720p->1080p then 1080p->4K).
