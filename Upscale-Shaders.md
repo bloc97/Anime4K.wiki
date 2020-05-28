@@ -27,7 +27,7 @@ CNN_M and CNN_L variants also introduces small amounts of checkerboard artifacts
 
 As this shader doubles the image size and quadruples the number of pixels, other shaders placed after this will be 4x slower than if it were to be placed before.
 
-`Anime4K_Auto_Downscale_Pre_x4.glsl` can be used between the first pass and the second pass of upscaling for 1440p/4K monitors. This shader downscales the intermediate image so that the second upscaling pass does not upscale beyond your screen size, wasting processing power.
+`Anime4K_Auto_Downscale_Pre_x4.glsl` can be used between the first pass and the second pass of upscaling for 1440p/4K monitors. This shader downscales the intermediate image so that the second upscaling pass does not upscale beyond your screen size and waste processing power.
 
 `mpv` does not support activating the same shader twice. It is recommended to use different variants for larger upscales, with the slowest/highest quality variant running first. Copying and renaming the shader works, but due to an unknown cause, the shaders will run significantly slower. Thus it highly recommended to use different variants.
 
