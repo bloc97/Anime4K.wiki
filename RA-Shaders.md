@@ -13,7 +13,7 @@ Anime4K_RA_DoG.glsl
 ## Description
 Tries to reduce the magnitude of resampling artifacts caused by non-linear resampling. E.g. ringing, aliasing.
 
-The recommended version to use is Anime4K_Upscale_CNN_L_x2.glsl for mid/high end GPUs and Anime4K_Upscale_CNN_M_x2.glsl for less powerful GPUs. Only use Anime4K_Upscale_CNN_UL_x2.glsl if you have a very high end GPU like Vega 64 or RTX 2080.
+The recommended version to use is `Anime4K_Upscale_CNN_L_x2.glsl` for mid/high end GPUs and `Anime4K_Upscale_CNN_M_x2.glsl` for less powerful GPUs. Only use `Anime4K_Upscale_CNN_UL_x2.glsl` if you have a very high end GPU like Vega 64 or RTX 2080.
 
 ## Related shaders
 
