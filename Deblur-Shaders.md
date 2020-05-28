@@ -16,7 +16,7 @@ Performs super-resolution. Decreases blur in an image with the expectation that 
 The recommended version to use is `Anime4K_Deblur_DoG.glsl`.
 
 ## Related shaders
-[DTD Shader](DTD-Shaders)  
+[DTD Shader](DTD-Shaders) - A deblur shader with better perceptual quality.  
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)
 
 ## Settings
