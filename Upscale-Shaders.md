@@ -1,4 +1,4 @@
-## Example (Original / Upscaled)
+## Example (Original / Processed)
 <img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/LR.png" width="350" />
 <img src="https://github.com/bloc97/Anime4K/blob/master/results/Comparisons/knnw/Crop/SR.png" width="350" />
 
