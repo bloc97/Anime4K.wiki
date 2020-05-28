@@ -15,7 +15,7 @@ Anime4K_Upscale_Original_x2.glsl
 Performs super-resolution. Doubles image size with the expectation that the low resolution image is artifact-free. (I.e. No noise, blur or any other degradation.)
 
 ## Related shaders
-[Upscale+Deblur Shaders](Upscale-Deblur-Shaders)
+[Upscale+Deblur Shaders](Upscale-Deblur-Shaders)  
 [Upscale+Denoise Shaders](Upscale-Denoise-Shaders)
 
 ## Special considerations
