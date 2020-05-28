@@ -12,6 +12,8 @@ Anime4K_ThinLines_VeryFast.glsl
 ## Description
 Makes lines thinner. Good for older anime where lines are very thick when upscaled to 1080p or 4K. Use according to personal taste and type of anime.
 
+The recommended version to use is `Anime4K_ThinLines_HQ.glsl`.
+
 ## Related shaders
 [Line Darkening Shader](Line-Darkening-Shader)  
 [DTD Shader](DTD-Shader)
