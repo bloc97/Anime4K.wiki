@@ -20,6 +20,7 @@ The recommended version to use is `Anime4K_Deblur_DoG.glsl`.
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)
 
 ## Settings
+Settings for `Anime4K_Deblur_DoG.glsl`, `Anime4K_Deblur_CNN_M.glsl` and `Anime4K_Deblur_CNN_L.glsl`.
 ```
 #define STRENGTH 0.6 //De-blur proportional strength, higher is sharper. However, it is better to tweak BLUR_CURVE instead to avoid ringing.
 #define BLUR_CURVE 0.6 //De-blur power curve, lower is sharper. Good values are between 0.3 - 1. Values greater than 1 softens the image;
@@ -27,6 +28,10 @@ The recommended version to use is `Anime4K_Deblur_DoG.glsl`.
 #define NOISE_THRESHOLD 0.001 //Value where curve stops, used to not sharpen noise. Only de-blur values that fall above this threshold.
 ```
 
+Settings for `Anime4K_Deblur_Original.glsl`.
+```
+#define REFINE_STRENGTH 1 //Strength of edge refinement, good values are between 0.2 and 4
+```
 ## Special considerations
 Any non-Gaussian degradation remaining on the image will be amplified. It is better to use other shaders first to reduce noise or other artifacts.
 
