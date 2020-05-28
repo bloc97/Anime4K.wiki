@@ -33,3 +33,7 @@ The bilateral mean filter seeks the mean as the central tendency. It is the soft
 The bilateral median filter seeks the median as the central tendency. It is the slowest of the three variants, since the median is the hardest central tendency to find. At high strengths it does not blur edges, but might cause quantization-like artifacts such as banding.
 
 The bilateral mode filter seeks the mode as the central tendency. It is faster than the median, and does not introduce blur to edges at high strengths. However it does tend to introduce some aliasing, but it is unnoticeable at higher resolutions.
+
+Increasing `INTENSITY_SIGMA` in the settings will make the denoise stronger without any performance cost, but will introduce artifacts as mentioned above depending on the variant.
+
+Increasing `SPATIAL_SIGMA` in the settings will make the denoise stronger and make the algorithm run slower, as it will need to look at pixels further away (larger receptive field).
