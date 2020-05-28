@@ -12,7 +12,7 @@ Anime4K_Upscale_Original_x2.glsl
 ```
 
 ## Description
-Performs super-resolution. Doubles image size with the expectation that the low resolution image is artifact-free. (I.e. No noise, blur or any other degradation.)
+Performs super-resolution. Doubles image size with the expectation that the low resolution image is artifact-free. (I.e. No noise, blur or any other degradation.) Different variants of upscaling shaders can be stacked for x4 or even x8 upscaling.
 
 ## Related shaders
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)  
@@ -26,3 +26,5 @@ CNN_M and CNN_L variants also introduces small amounts of checkerboard artifacts
 As this shader doubles the image size and quadruples the number of pixels, other shaders placed after this will be 4x slower.
 
 `Anime4K_Auto_Downscale_Pre_x4.glsl` can be used between the first pass and the second pass of upscaling for 1440p/4K monitors. This shader downscales the intermediate image so that the second upscaling pass does not upscale beyond your screen size, wasting processing power.
+
+`mpv` does not support activating the same shader twice. It is recommended to use different variants for larger upscales, with the slowest/highest quality variant running first. Copying and renaming the shader works, but due to an unknown cause, the shaders will run significantly slower. Thus it highly recommended to use different variants.
