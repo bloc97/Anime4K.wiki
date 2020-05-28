@@ -2,9 +2,10 @@ Welcome to the Anime4K wiki!
 
 Here you will find information about each specific shader included in Anime4K, their effects and their underlying algorithm.
 
-All shaders fall in one or many of these specific categories:
+All shaders fall in one or many of these specific categories:  
+*For more details and visual comparisons, please follow the links.*
 
-- **Upscale shaders** (Performs super-resolution. Increases (usually double) image size with the expectation that the low resolution image is artifact-free. I.e. No noise, blur or any other degradation.)
+- **[Upscale shaders](Upscale-Shaders)** (Performs super-resolution. Increases (usually double) image size with the expectation that the low resolution image is artifact-free. I.e. No noise, blur or any other degradation.)
   - High quality CNN shaders (M/L/UL variants)
   - Fast DoG shader. It is effectively a repurposed deblur shader. We assume that bilinear upscaling is similar to a gaussian kernel degradation. See deblur shaders section.
   - The original Anime4K algorithm. Is also effectively a deblur shader but designed to handle the specific case of blur caused by bilinear upscaling.
