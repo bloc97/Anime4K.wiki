@@ -32,3 +32,6 @@ All shaders fall in one or many of these specific categories:
   - The DTD shader (Short for Darken-Thin-Deblur shader) (Tries to restore perceptual quality of lines in blurry images by darkening lines, thinning them and then applying a deblur shader. This undoes what blur does to lines, since blur spreads lines out, thickens them and makes them lighter.)
   - Upscale + Deblur (Computes the residual using the underlying algorithm, does super-resolution and then uses the same residual to deblur the image for free.)
   - Upscale + Denoise (Upscaling CNNs trained with noisy images, thus they learned joint super-resolution and denoising.)
+
+- **Joint Chroma Upsampling**
+  - Anime4K does not provide a guided chroma upsampling shader since a very good one already exists. The [igv/KrigBilateral.glsl](https://gist.github.com/igv/a015fc885d5c22e6891820ad89555637) shader upscales the chroma channels using the luma channel as guide.
