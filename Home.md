@@ -7,11 +7,11 @@ All shaders fall in one or many of these specific categories:
 
 - **[Upscale shaders](Upscale-Shaders)** (Performs super-resolution. Increases (usually double) image size with the expectation that the low resolution image is artifact-free. I.e. No noise, blur or any other degradation.)
   - High quality CNN shaders (M/L/UL variants)
-  - Fast DoG shader. It is effectively a repurposed deblur shader. We assume that bilinear upscaling is similar to a gaussian kernel degradation. See deblur shaders section.
+  - Fast DoG shader. It is effectively a repurposed deblur shader. We assume that bilinear upscaling is similar to a Gaussian kernel degradation. See deblur shaders section.
   - The original Anime4K algorithm. Is also effectively a deblur shader but designed to handle the specific case of blur caused by bilinear upscaling.
-- **Deblur shaders** (Performs super-resolution. Decreases blur in an image with the expectation that it is degraded with a gaussian kernel. Image size is left unchanged.)
+- **Deblur shaders** (Performs super-resolution. Decreases blur in an image with the expectation that it is degraded with a Gaussian kernel. Image size is left unchanged.)
   - Difference of Gaussians (DoG) deblur shader. Performs non-linear residual enhancement with clamping to prevent overshoot. The power function used turns it from a simple sharpen filter to a deblur filter.
-  - The original Anime4K algorithm repurposed as a deblur shader. We assume that a gaussian kernel degradation is similar to the blur produced by bilinear upscaling.
+  - The original Anime4K algorithm repurposed as a deblur shader. We assume that a Gaussian kernel degradation is similar to the blur produced by bilinear upscaling.
   - CNN upscalers repurposed as a deblur shader (M/L variants). Similar to DoG but the residual is obtained using the CNNs.
   - DTD shader (See mixed shaders section.)
   - Mixed Upscale + Deblur CNN shaders (See mixed shaders section.)
