@@ -20,3 +20,5 @@ Any degradation remaining on the image will be amplified. It is better to use ot
 CNN_M and CNN_L variants also introduces small amounts of checkerboard artifacts due to the pixelshuffle layer and the low parameter count.
 
 As this shader doubles the image size and quadruples the number of pixels, other shaders placed after this will be 4x slower.
+
+`Anime4K_Auto_Downscale_Pre_x4.glsl` can be used between the first pass and the second pass of upscaling for 1440p/4K monitors. This shader downscales the intermediate image so that the second upscaling pass does not upscale beyond your screen size, wasting processing power.
