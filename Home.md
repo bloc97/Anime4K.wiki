@@ -12,6 +12,7 @@ All shaders fall in one or many of these specific categories:
   - Difference of Gaussians (DoG) deblur shader. Performs non-linear residual enhancement with clamping to prevent overshoot. The power function used turns it from a simple sharpen filter to a deblur filter.
   - The original Anime4K algorithm repurposed as a deblur shader. We assume that a gaussian kernel degradation is similar to the blur produced by bilinear upscaling.
   - CNN upscalers repurposed as a deblur shader (M/L variants). Similar to DoG but the residual is obtained using the CNNs.
+  - DTD shader (See mixed shaders section.)
 - **Denoise shaders** (Performs denoising. Decrease the noise level in an image. Different shaders have different expectation of the noise distribution.)
   - Bilateral filters (Mean/Median/Mode variants) (Each is better at reducing a specific type of noise distribution and have different perceptual qualities.)
   - Mixed Upscale+Denoise CNN shaders (See mixed shaders section.)
