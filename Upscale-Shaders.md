@@ -23,7 +23,7 @@ The recommended version to use is `Anime4K_Upscale_CNN_L_x2.glsl` for mid/high e
 ## Special considerations
 Any degradation remaining on the image will be amplified. It is better to use other shaders first to reduce noise or blur.
 
-CNN_M and CNN_L variants also introduces small amounts of checkerboard artifacts due to the pixelshuffle layer and the low parameter count.
+CNN_M and CNN_L variants also introduces small amounts of checkerboard artifacts due to the pixelshuffle layer and the low parameter count. This is usually unnoticeable under live conditions.
 
 As this shader doubles the image size and quadruples the number of pixels, other shaders placed after this will be 4x slower than if it were to be placed before.
 
