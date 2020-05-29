@@ -23,6 +23,6 @@ The recommended version to use is `Anime4K_RA_CNN_L.glsl` for mid/high end GPUs 
 ```
 
 ## Special considerations
-CNN_M and CNN_L variants introduces small amounts of checkerboard artifacts due to the pixelshuffle layer and the low parameter count.
+CNN_M and CNN_L variants introduces small amounts of checkerboard artifacts due to the pixelshuffle layer and the low parameter count. This is usually unnoticeable under live conditions.
 
 As higher resolution anime (E.g. 1080p) have less sub-pixel detail, it is possible to use low quality variants such as `Anime4K_RA_DoG.glsl` for better speed without compromising much quality. The CNN shaders are best at processing sub-pixel detail, and they are usually overkill for 1080p, especially if a previous upscaling pass was used (eg. 720p->1080p).
