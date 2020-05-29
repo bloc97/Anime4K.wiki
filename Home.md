@@ -33,5 +33,5 @@ All shaders fall in one or many of these specific categories:
   - Upscale + Deblur (Computes the residual using the underlying algorithm, does super-resolution and then uses the same residual to deblur the image for free.)
   - Upscale + Denoise (Upscaling CNNs trained with noisy images, thus they learned joint super-resolution and denoising.)
 
-- **Joint Chroma Upsampling**
+- **Joint bilateral upsampling (JBU Filter) for chroma**
   - Anime4K does not provide a guided chroma upsampling shader since a very good one already exists. The [igv/KrigBilateral.glsl](https://gist.github.com/igv/a015fc885d5c22e6891820ad89555637) shader upscales the chroma channels using the luma channel as guide.
