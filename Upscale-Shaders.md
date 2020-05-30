@@ -7,6 +7,7 @@
 Anime4K_Upscale_CNN_M_x2.glsl
 Anime4K_Upscale_CNN_L_x2.glsl
 Anime4K_Upscale_CNN_UL_x2.glsl
+Anime4K_Upscale_DTD_x2.glsl
 Anime4K_Upscale_DoG_x2.glsl
 Anime4K_Upscale_Original_x2.glsl
 ```
@@ -14,11 +15,14 @@ Anime4K_Upscale_Original_x2.glsl
 ## Description
 Performs super-resolution. Doubles image size with the expectation that the low resolution image is artifact-free. (I.e. No noise, blur or any other degradation.) Different variants of upscaling shaders can be stacked for x4 or even x8 upscaling.
 
-The recommended version to use is `Anime4K_Upscale_CNN_L_x2.glsl` for mid/high end GPUs and `Anime4K_Upscale_CNN_M_x2.glsl` for less powerful GPUs. Only use `Anime4K_Upscale_CNN_UL_x2.glsl` if you have a very high end GPU like Vega 64 or RTX 2080.
+The recommended version to use for videos smaller than 1080p is `Anime4K_Upscale_CNN_L_x2.glsl` for mid/high end GPUs and `Anime4K_Upscale_CNN_M_x2.glsl` for less powerful GPUs. Only use `Anime4K_Upscale_CNN_UL_x2.glsl` if you have a very high end GPU like Vega 64 or RTX 2080.
+
+An alternative for 1080p media can be `Anime4K_Upscale_DTD_x2.glsl`. This shader is less accuracy than CNN variants, but provides higher perceptual quality. CNN shaders can be excessive and borderline useless when used on 1080p anime, except when the anime have significant sub-pixel detail, such as some modern feature film animations.
 
 ## Related shaders
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)  
 [Upscale+Denoise Shaders](Upscale-Denoise-Shaders)
+[DTD Shader](DTD-Shader)
 
 ## Special considerations
 Any degradation remaining on the image will be amplified. It is better to use other shaders first to reduce noise or blur.
