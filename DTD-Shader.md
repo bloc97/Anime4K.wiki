@@ -13,7 +13,7 @@ Not a shader per-se, but a combination of three shaders. DTD is short for Darken
 
 For blurry images, this shader restores perceptual quality better than deblur alone.
 
-If we treat bilinear upscaling as a gaussian blur degradation, the DTD shader can be used to upscale an image quickly with good perceptual quality.
+If we treat bilinear upscaling as a gaussian blur degradation, the DTD shader can be adjusted to upscale an image quickly with good perceptual quality.
 
 ## Related shaders
 See related shaders for settings and special considerations.  
