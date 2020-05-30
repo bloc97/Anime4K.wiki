@@ -28,7 +28,7 @@ The recommended version to use is `Anime4K_Denoise_Bilateral_Mode.glsl`.
 ## Special considerations
 Bilateral filters preserve edges, but when the strength values are increased (`INTENSITY_SIGMA` and `SPATIAL_SIGMA`), the three variants behave differently.
 
-The bilateral mean filter seeks the mean as the central tendency. It is the softest and fastest of the three variants, and introduces blur when set to a high strength.
+The bilateral mean filter seeks the mean as the central tendency. It is the softest and fastest of the three variants, but introduces blur when set to a high strength.
 
 The bilateral median filter seeks the median as the central tendency. It is the slowest of the three variants, since the median is the hardest central tendency to find. At high strengths it does not blur edges, but might cause quantization-like artifacts such as banding.
 
