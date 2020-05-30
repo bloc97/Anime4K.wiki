@@ -5,6 +5,7 @@
 ## Files
 ```
 Anime4K_ThinLines + Anime4K_DarkLines + (Anime4K_Deblur or Anime4K_Upscale_Deblur)
+Anime4K_Upscale_DTD_x2.glsl
 ```
 
 ## Description
@@ -12,8 +13,11 @@ Not a shader per-se, but a combination of three shaders. DTD is short for Darken
 
 For blurry images, this shader restores perceptual quality better than deblur alone.
 
+If we treat bilinear upscaling as a gaussian blur degradation, the DTD shader can be used to upscale an image quickly with good perceptual quality.
+
 ## Related shaders
 See related shaders for settings and special considerations.  
 [Line Thinning Shader](Line-Thinning-Shader)  
 [Line Darkening Shader](Line-Darkening-Shader)  
-[Deblur Shaders](Deblur-Shaders)
+[Deblur Shaders](Deblur-Shaders)  
+[Upscale Shaders](Upscale-Shaders)
