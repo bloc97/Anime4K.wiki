@@ -30,4 +30,6 @@ Since the definition of what is a "line" is ambiguous, this shader might warp sm
 
 The Fast/VeryFast variants perform warping on a lower resolution mask. This might affect quality on small details, but significantly improves speed.
 
+Unlike other shaders, this shader's computational complexity scales with O(n^3) instead of O(n^2). An image twice the size will make the shader 8x slower. Be careful when using this shader on very large images (E.g. >1440p) and consider using the lower quality, faster variants.
+
 Due to this shader using bilinear filtering for better performance, small details *might* be blurred when using this shader.
