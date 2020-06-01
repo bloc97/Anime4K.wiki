@@ -21,7 +21,7 @@ An alternative for 1080p media can be `Anime4K_Upscale_DTD_x2.glsl`. This shader
 
 ## Related shaders
 [Upscale+Deblur Shaders](Upscale-Deblur-Shaders)  
-[Upscale+Denoise Shaders](Upscale-Denoise-Shaders)
+[Upscale+Denoise Shaders](Upscale-Denoise-Shaders)  
 [DTD Shader](DTD-Shader)
 
 ## Special considerations
