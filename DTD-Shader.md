@@ -4,7 +4,7 @@
 
 ## Files
 ```
-Anime4K_ThinLines + Anime4K_DarkLines + (Anime4K_Deblur or Anime4K_Upscale_Deblur)
+Anime4K_DarkLines + Anime4K_ThinLines + (Anime4K_Deblur or Anime4K_Upscale_Deblur)
 Anime4K_Upscale_DTD_x2.glsl
 ```
 
